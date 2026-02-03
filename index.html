@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>AR Bookshelf</title>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    <script src="https://cdn.rawgit.com/jeromeetienne/AR.js/master/aframe/build/aframe-ar.js"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene embedded arjs>
+      
+      <!-- Bookshelf -->
+      <a-box position="0 0.5 -2" depth="0.3" height="1" width="1.5" color="#8B4513"></a-box>
+      
+      <!-- Books -->
+      <a-box position="-0.6 0.8 -1.99" depth="0.2" height="0.5" width="0.2" color="#FF0000"></a-box>
+      <a-box position="-0.2 0.8 -1.99" depth="0.2" height="0.5" width="0.2" color="#00FF00"></a-box>
+      <a-box position="0.2 0.8 -1.99" depth="0.2" height="0.5" width="0.2" color="#0000FF"></a-box>
+      <a-box position="0.6 0.8 -1.99" depth="0.2" height="0.5" width="0.2" color="#FFFF00"></a-box>
+      
+      <!-- Camera -->
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
